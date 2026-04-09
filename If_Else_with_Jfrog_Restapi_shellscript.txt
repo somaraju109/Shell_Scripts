@@ -1,0 +1,44 @@
+Aotumation 01- IF ELSE BLOCK WITH JFORG REST API
+------------------------------------------------
+
+CICD=true
+
+WORKSPACE=/apps/opt/users/
+
+JOB_BASE_NAME=Test_demo
+
+if [[$CICD=true]]
+
+Then
+
+echo "CI/CD pipe line check"
+
+file="{WORKSPACE}/html/basic_report.html"
+
+REPROTNAME=${JOB_BASE_NAME}_${BUILD_NUMBER}. Test_demo_10
+
+echo "CICD Check starting"
+
+if [ -f"$file"]; then 
+
+					echo "testRorpt file fund sending to artifactory". -T --> Target
+					
+					curl-H X-JFrog-Art-Api:Token -T $file https://oneartifactorycluld/artifactory/CICD/Rports/$REPROTNAME.html
+					
+					curl-H X-JFrog-Art-Api:Token -T $file https://oneartifactorycluld/artifactory/CICD/Rports/$REPROTNAME
+ else 
+
+					echo"TestReport not found"
+  					
+					
+					
+ fi
+ 
+fi 
+
+--------------------------------------------------------
+
+
+
+
+

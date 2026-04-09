@@ -1,0 +1,92 @@
+Automation -2 For Loop with Jira Rest Api
+-------------------------------------------
+
+For ip in $(cat ip.txt)  10.118.10.119
+
+do 
+
+		Curl -u GITLAB:Token -X PUT --data '{"update":{"labels":[{"add":""$TEAMNAME-$version""}]}}' --header "Contend-Type:application/json" https://jira.com/rest/api/2/issue/2341
+		
+		
+		Curl -u GITLAB:Token -X PUT --data'{"update":{"comment":[{"add":{"body":""$version""}}]}} --header "Content-Type:applicaiton/json" https://jira.com/rest/api/2/issue/@line 
+		
+		echo "Name read for file - $line"
+		
+		done
+		
+----------------------------------------------------------------
+		Vim forloop.sh 
+		for line in $(cat test.sh)
+		do 
+		echo $line
+		done
+		
+		sh forloop.sh
+		IN CLI
+		
+		$ip
+		Echo $ip
+		10.118
+		
+		2341
+		3555
+		77778
+---------------------------------------------------------------
+
+For ip in $(cat ip.txt) 10.118.10.119
+
+do 
+
+		curl -u GITLAP:Token -x PUT --data '{"update":{"labels":[{"add": ""$TEAMNAME-$version""}]}}' -- header "content-Type:applicaiton/json" hettps://jira/com/rest/api/2/issue/2341
+		
+		curl -u GITLAB:Token -X PUT --data '{"update":{"comment":[{"add":{"body": ""$version""}]}}' -- header "content-Type:applicaiton/json" https://jira/com/rest/api/2/issue/2341
+		
+		echo "Name read for file - $line"
+		
+		done
+		
+		
+--------------------------------------------------------------
+
+For ip in $ (cat ip.txt) 10.118.10.119
+
+do
+
+		curl -u GITLAP:Token -X PUT --data '{update":{"labels":[{"add": ""TEAMNAME-$version""}]}}' -- header "content-Type:application/json" https://jira/com/rest/api/2/issue/2341
+		
+		curl -u GITLAP:Token -X PUT --data '{update":{"comment":[{"add": {"body": ""$version""}]}}' -- header"content-Type:applicaiton/json" https://jira/com/rest/api/2/issue/2341
+		
+		echo "Name read for file -$line"
+		
+		done
+		
+---------------------------------------------------------------
+
+For ip in $(cat ip.txt) 10.118.10.119
+
+do 
+
+		curl -u GITLAB:Token -X PUT --data '{"update" {"lables":[{"add":"$TEAMNAME-$Verson""}]}}' --hedear "content-Type:applicaiton/json" https://jira/com/rest/api/2/issue/2341
+		
+		curl -u GITLAB:Token -X PUT --data '{"update" {"comment": [{"add":"body": ""$version""}]}}' -header "content-Type:application/Json" https://jira/com/rest/api/2/issue/@line
+		
+		echo "Name read for file -$line"
+		
+		done		
+		
+---------------------------------------------------------------
+
+For ip in $(cat ip.txt) 10.118.10.119
+
+do 	
+
+		curl -U GITLAB:Token -x PUT --data '{"update": {"lables":[{"add": "$TEAMNAME-$Version""}]}}' --header "content-Type:application/json https://jira/com/rest/api/2/issue/2341
+		
+		curl -U GITLAB:Token -X PUT --data '{"update": {"comment":[{"body":""$version""}]}}' -header "content-Type:applicaiton/json https://jira/com/rest/api/2/issue/@line
+		
+		echo "Name read for file $line"
+		
+		done
+----------------------------------------------------------------
+
+

@@ -1,0 +1,9 @@
+
+
+Commands:
+
+1. In a file I have ip addresses, I want list unique ip addresses with number of times its present in file?
+
+grep -E -O "([0-9]{0,3}[\.]{3}[0-9]{0,3})" logfil" |sort | uniq -c | sort -nr 
+
+grep -E -O "([0-9]{0,3}[\.]{3}[0-9]{0,3}" logfile | sort | uniq -c | sort -nr 

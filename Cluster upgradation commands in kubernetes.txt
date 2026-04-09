@@ -1,0 +1,10 @@
+AKS CLUSTER UPGRADEATION COMMANDS: 
+
+kubectl get nodes 
+
+kubectl version 
+
+az aks show --resource-group azure-aks-rg --name testing-aks-cluster --output table 
+az aks get-upgrades --resource-group azure-aks-rg --name testing-aks-cluster --output table
+az aks upgrades --resource-group azure-aks-rg -name testing-aks-cluster --kubernetes-version 1.27.10
+az aks show --resource-group azure-aks-rg --name testing-aks-cluster --output table

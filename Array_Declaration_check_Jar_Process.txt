@@ -1,0 +1,32 @@
+Automation 3 - Array Declaration To Check Json process
+
+#!/bin/bash
+
+array=(helloservice heiservice nameservice managerservice teamservice)
+
+for line in "$(array[@]}"
+
+do 
+
+	COUNT=`ps -ef | grep helloservice | grep -v grep | wc -l`. RUNNING ,3
+	
+	MAX=2
+	
+	echo $line
+	
+	echo $ COUNT
+		if [$COUNT -gt $MAX]
+		
+	Then 
+	
+		echo $line
+		PROCS=`ps -ef | grep $line | grep -v grep | awk '{print $2,$11,$12,$13}' | sort -k 4`
+		JAT=`echo "${PROCS}" | awk -F"-Djar_name=| "{print $5'`
+		echo $JAT
+		JAR_RUN=`ech $JAR | sed 's//,/g'`
+		echo $JAR_RUN
+		cd/app/nnos/vzomega/scripts
+		/mai.sh $line $JAR_RUN $COUNT
+	fi
+	
+done

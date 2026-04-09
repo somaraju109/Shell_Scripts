@@ -1,0 +1,19 @@
+import json
+
+def lambda_handler(event, context):
+    # Print the details of the S3 event
+    print("Received S3 event:")
+    print(json.dumps(event, indent=2))
+
+    # Extract relevant information from the event
+    bucket_name = event['Records'][0]['s3']['bucket']['name']
+    object_key = event['Records'][0]['s3']['object']['key']
+
+    # Your custom logic based on the event goes here
+    print(f"Object created in bucket '{bucket_name}' with key '{object_key}'")
+
+    # Return a response (optional)
+    return {
+        'statusCode': 200,
+        'body': json.dumps({'message': 'Lambda function executed successfully'})
+    }
